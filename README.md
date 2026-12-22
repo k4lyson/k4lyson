@@ -1,16 +1,29 @@
-## Hi there 👋
+# Gilvandro Kalyson
 
-<!--
-**k4lyson/k4lyson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor full stack com foco em UX e UI** · Java, JavaScript e MySQL
+Santa Catarina, Brasil
 
-Here are some ideas to get you started:
+Cursando Engenharia de Software. Gosto de ver a ideia virar tela e de pensar o caminho que a pessoa faz dentro do sistema, do desenho no Figma até o código.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](www.linkedin.com/in/gilvandrokalyson)
+
+---
+
+## Destaque
+
+**Cronos: sistema desktop de gerenciamento de tempo e tarefas.** Projeto de conclusão do curso técnico em Informática, feito em trio, com mais de 160 commits.
+
+- Minha parte: design das telas no Figma, experiência do usuário e fluxo de navegação
+- Funcionalidades: login, cadastro de tarefas, painel de indicadores de tempo e acompanhamento do sono
+- Tecnologias: Java, MySQL, Apache NetBeans
+- [Ver o repositório](https://github.com/k4lyson/chronos-INF25-2026)
+
+---
+
+## Tecnologias
+
+Java · JavaScript · MySQL · Git e GitHub · Figma
+
+## Estudando agora
+
+JavaScript e React, SQL e criação de APIs, com o objetivo de construir projetos completos, da tela ao banco de dados.
