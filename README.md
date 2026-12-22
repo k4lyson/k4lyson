@@ -1,6 +1,6 @@
 # Gilvandro Kalyson
 
-**Desenvolvedor full stack com foco em UX e UI** · Java, JavaScript e MySQL
+**Desenvolvedor full stack com foco em UX e UI** · Java, JavaScript e MySQL 
 Santa Catarina, Brasil
 
 Cursando Engenharia de Software. Gosto de ver a ideia virar tela e de pensar o caminho que a pessoa faz dentro do sistema, do desenho no Figma até o código.
