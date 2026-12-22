@@ -5,7 +5,7 @@ Santa Catarina, Brasil
 
 Cursando Engenharia de Software. Gosto de ver a ideia virar tela e de pensar o caminho que a pessoa faz dentro do sistema, do desenho no Figma até o código.
 
-[LinkedIn](www.linkedin.com/in/gilvandrokalyson)
+[LinkedIn]([www.linkedin.com/in/gilvandrokalyson](https://www.linkedin.com/in/gilvandrokalyson/))
 
 ---
 
